@@ -1,0 +1,12 @@
+node_modules/
+output/
+.DS_Store
+*.log
+
+# Personal data — kept out of git so the repo can be public.
+# Templates live alongside as `*.example.*`. `npm run init` copies them in.
+cv.md
+config/profile.yml
+data/in-flight.md
+data/applied.md
+data/rejected.md

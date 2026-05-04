@@ -1,0 +1,94 @@
+# =============================================================================
+# TEMPLATE FILE — DO NOT USE AS-IS.
+#
+# This file's placeholder values (Jane Smith, jane.smith@example.com, etc.)
+# are here to show you the expected shape. To set up your workspace, just
+# open Claude Code in this project and type `/start` — Claude will walk you
+# through creating config/profile.yml from this template, step by step.
+# =============================================================================
+
+candidate:
+  full_name: "Jane Smith"
+  email: "jane.smith@example.com"
+  phone: "+1-555-555-5555"
+  location: "City, ST"
+  linkedin: "linkedin.com/in/janesmith/"
+  portfolio_url: "https://janesmith.dev"
+  github: "github.com/janesmith"
+  # twitter: "https://x.com/janesmith"
+
+target_roles:
+  # Your North Star roles — what you're optimizing for
+  primary:
+    - "Senior Software Engineer"
+    - "Staff Software Engineer"
+  # Archetypes help the evaluation system score fit
+  archetypes:
+    - name: "Backend / Distributed Systems Engineer"
+      level: "Senior/Staff"
+      fit: "primary"            # primary = dream role, secondary = good fit, adjacent = stretch
+    - name: "Platform Engineer"
+      level: "Staff"
+      fit: "secondary"
+    - name: "AI / LLM Systems Engineer"
+      level: "Senior"
+      fit: "adjacent"
+
+narrative:
+  # Your professional headline (1 line)
+  headline: "Senior Software Engineer building scalable, reliable backend systems"
+
+  # Your exit story — what makes you unique
+  exit_story: "Led the re-architecture of a critical pipeline (10x throughput, zero data loss) and shipped a side-project SaaS end-to-end. Now looking to apply distributed-systems experience to an AI-driven product team."
+
+  # Your top 3-5 superpowers
+  superpowers:
+    - "Designing high-throughput distributed systems"
+    - "Reliability engineering (retries, DLQ, idempotency)"
+    - "End-to-end product ownership"
+    - "Turning complex systems into simple architectures"
+
+  # Proof points — projects, articles, case studies with measurable impact
+  proof_points:
+    - name: "Pipeline Re-architecture at $COMPANY"
+      url: ""                   # optional
+      hero_metric: "Increased throughput 3x and eliminated message loss"
+    - name: "SideProject SaaS"
+      url: "https://example.com"
+      hero_metric: "Built end-to-end product with N paying users"
+
+  # Optional: dashboard/demo URL with credentials
+  # dashboard:
+  #   url: "https://janesmith.dev/demo"
+  #   password: "demo-2026"
+
+compensation:
+  target_range: "$200K-280K"     # Your target total comp
+  currency: "USD"
+  minimum: "$180K"               # Walk-away number
+  location_flexibility: "Remote (US) or hybrid in $YOUR_CITY"
+
+location:
+  country: "United States"
+  city: "Your City"
+  timezone: "PST"
+  visa_status: "No sponsorship needed"
+  # For remote roles outside your country:
+  # onsite_availability: "1 week/month in any city"
+
+# Default values for application forms.
+# Used to prefill common fields. Override per-application if needed.
+application_defaults:
+  current_company: "Your Current Employer"
+  how_did_you_hear: "LinkedIn"
+
+# Self-ID / EEO answers for application forms.
+# Optional — leave blank or remove if you'd rather decline-to-answer.
+demographics:
+  gender: ""
+  transgender: ""
+  sexual_orientation: ""
+  disability: ""
+  veteran_status: ""
+  ethnicity: ""
+  military_service: ""

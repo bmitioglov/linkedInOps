@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-ops",
+  "version": "0.1.0",
+  "description": "Open-source, chat-driven LinkedIn job-search workflow for Claude Code. Paste LinkedIn links, score, generate tailored CVs, track applications.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "pdf": "node generate-pdf.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.58.1"
+  }
+}
