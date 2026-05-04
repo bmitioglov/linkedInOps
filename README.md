@@ -53,7 +53,7 @@ You don't need to clean URLs. A pasted address like `linkedin.com/jobs/search-re
 - Updates the row's status to `PDF Ready` with the PDF path filled in
 - Moves the rest of the batch (the roles you didn't pick) from `in-flight.md` → `rejected.md` with a one-line reason
 
-**Tailoring rule — never invent metrics.** Claude only reformulates what's already in your `cv.md`. It will not add skills or numbers you don't have.
+**Tailoring rule — never invent experience.** Claude only reframes what's already in your `cv.md`. It will not add jobs you didn't hold, companies you didn't work at, projects you didn't build, skills you don't have, or numbers you can't back up. Tailoring is reordering, emphasis, and JD-aligned vocabulary on top of your real history — nothing more. The PDFs that go out under your name are your real CV, every time.
 
 **State after:** `in-flight.md` has only the picks (now `PDF Ready`); the rejects are in `rejected.md`.
 

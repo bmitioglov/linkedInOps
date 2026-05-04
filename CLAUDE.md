@@ -141,7 +141,7 @@ Then ask: "Which ones do you want PDFs for? The rest go to Rejected."
 When the user names which roles to make PDFs for (or says "all in review", "top N", etc.):
 
 For each chosen row in `in-flight.md`:
-1. Tailor the CV: rewrite Professional Summary with JD keywords + the candidate's exit narrative; pick 6–10 Core Competencies from the JD; reorder Work Experience bullets and pick top 3 Projects most relevant to the JD; refresh Skills section. Never fabricate metrics — reuse what's in `cv.md` with vocabulary from the JD.
+1. Tailor the CV: rewrite Professional Summary with JD keywords + the candidate's exit narrative; pick 6–10 Core Competencies from the JD; reorder Work Experience bullets and pick top 3 Projects most relevant to the JD; refresh Skills section. **Never invent experience.** Do not add jobs, companies, projects, skills, certifications, metrics, dates, or achievements that aren't already in `cv.md`. Tailoring = reordering bullets, emphasizing the JD-relevant ones, and rephrasing existing content with JD vocabulary. If the JD asks for something the candidate genuinely doesn't have, it stays out — don't manufacture proof. If you're tempted to add something not in `cv.md`, ask the user first whether it belongs in the source CV; never sneak it into a tailored PDF only.
 2. Slug the company name: lowercase, hyphens, no special chars (`Discord` → `discord`, `Paramount+` → `paramount`, `Staff Backend, Customer Obsession` → `customer-obsession`).
 3. Write the customized HTML to `/tmp/cv-{candidate-slug}-{company-slug}-{role-slug}.html` using `templates/cv-template.html` as the base. Pull the candidate name from `config/profile.yml`.
 4. Run `node generate-pdf.mjs /tmp/cv-...html output/cv-{candidate-slug}-{company-slug}-{role-slug}-{YYYY-MM-DD}.pdf --format=letter`.
@@ -200,7 +200,7 @@ The `#` column is a global incrementing integer across all 3 data files. To pick
 ## Hard rules
 
 1. **Never click Submit.** Never auto-apply on the user's behalf. The user explicitly confirms each application.
-2. **Never invent metrics.** All proof points come from `cv.md`. PDF tailoring reformulates existing metrics with JD vocabulary; it does not add skills the candidate doesn't have.
+2. **Never invent experience.** Every job, company, project, skill, certification, metric, date, and achievement in a tailored PDF must already exist in `cv.md`. Tailoring is reordering, emphasis, and JD-vocabulary rephrasing on top of the candidate's real history — never additions or fabrications. If the JD demands something the candidate genuinely lacks, leave it out and let the score reflect the gap. PDFs go out under the candidate's real name; honesty is non-negotiable.
 3. **Never auto-promote.** Don't move rows out of `Evaluated` without the user's say-so. Don't move PDF Ready → Applied without a notification.
 4. **Never delete rows.** State transitions move rows between files; the row count across all 3 files only grows.
 5. **Direct-paste = no location penalty.** See workflow Step 1c.
