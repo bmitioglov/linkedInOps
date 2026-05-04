@@ -1,4 +1,4 @@
-# linkedInOps
+# linkedin-ops
 
 A minimal, chat-driven LinkedIn job-search workflow for Claude Code. Built around three markdown files, one PDF generator, and a profile config.
 

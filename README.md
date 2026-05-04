@@ -1,4 +1,4 @@
-# linkedInOps
+# linkedin-ops
 
 A minimal, chat-driven **LinkedIn** job-search workflow for [Claude Code](https://claude.com/claude-code).
 
@@ -134,8 +134,8 @@ The whole setup is one command, then a chat with Claude.
 ### 1. Clone, install dependencies, and open Claude Code
 
 ```bash
-git clone <this-repo> linkedInOps
-cd linkedInOps
+git clone https://github.com/bmitioglov/linkedin-ops.git
+cd linkedin-ops
 npm install
 npx playwright install chromium
 claude
@@ -230,7 +230,7 @@ You can paste the messy LinkedIn URLs straight from your browser too — long on
 ## File map
 
 ```
-linkedInOps/
+linkedin-ops/
 ├── CLAUDE.md                          # Operator instructions — Claude reads this
 ├── README.md                          # This file (for humans)
 ├── .claude/commands/start.md          # The `/start` slash command — guided onboarding
@@ -303,7 +303,7 @@ Defined in the data files themselves. If you want extra columns (referrer, follo
 
 **`generate-pdf.mjs` complains about fonts.** The script rewrites relative `./fonts/` URLs to absolute `file://` paths so headless Chromium can resolve them. If you moved the fonts directory, update the `fontsDir` resolution in `generate-pdf.mjs`.
 
-**Claude isn't following the workflow.** It only reads `CLAUDE.md` from the project root when launched there. Make sure you ran `claude` from inside `linkedInOps/`, not from your home directory.
+**Claude isn't following the workflow.** It only reads `CLAUDE.md` from the project root when launched there. Make sure you ran `claude` from inside `linkedin-ops/`, not from your home directory.
 
 **`WebFetch` returned a login wall for a LinkedIn URL.** Rare — usually happens for recruiter-private or region-locked postings. Open the page in your browser, copy the JD text, and paste it into chat; Claude will score it the same way.
 

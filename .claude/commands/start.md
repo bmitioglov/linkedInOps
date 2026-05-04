@@ -1,5 +1,5 @@
 ---
-description: Walk a first-time user through linkedInOps setup, step by step
+description: Walk a first-time user through linkedin-ops setup, step by step
 ---
 
 The user just typed `/start`. They want you to onboard them — walk them through setting up the workspace **ONE STEP AT A TIME**, asking for confirmation between steps.
